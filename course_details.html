@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript for Beginners</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="SkillSpark.css">
+        <link rel="icon" type="image" href="C:\Users\shrey\Downloads\output-onlinetools.png">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- <nav>
+        <img src="C:\Users\shrey\OneDrive\Desktop\Logo3.png" alt="SkillSpark">
+        <div class="navigation">
+            <ul>
+                <li><a class="nav-item" href="SkillSpark.html">HOME</a></li>
+                <li><a class="nav-item" href="about.html">ABOUT</a></li>
+                <li><a class="active" href="courses.html">COURSES</a></li>
+                <li><a class="nav-item" href="contact.html">CONTACT</a></li>
+                <li><a class="btn" href="instructor.html">Become an Instructor</a></li>
+            </ul>
+        </div>
+    </nav> -->
+    
+    <nav>
+      <img src="Logo3.png" alt="SkillSpark">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+      <div class="navigation">
+          <ul>
+              <li><a class="nav-item" href="SkillSpark.html">HOME</a></li>
+              <li><a class="nav-item" href="about.html">ABOUT</a></li>
+              <li><a class="active" href="courses.html">COURSES</a></li>
+              <li><a class="nav-item" href="contact.html">CONTACT</a></li>
+              <li><a class="nav-item" href="instructor.html">INSTRUCTOR</a></li>
+				      <a class="nav-item" id="cart-icon" href="#" onclick="toggleCartPopup();"><i class="bi bi-cart"></i><span id="cart-count">0</span></a>
+          </ul>
+      </div>
+  </nav>        
+  
+
+    <div class="container7">
+        <div class="main-content">
+          <h2 class="course-title" style="font-weight: 600; color: #008080;">JavaScript For Beginners</h2>
+          <div>
+            <span class="rating">(5.0)</span>
+            <span class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i> 
+              </span>
+              <span>(239 reviews)</span>
+          </div>
+          <ul class="course-info">
+            <li>Enrolled Students - 2200</li>
+            <li>Created By - Michael Johnson</li>
+            <li>Last Updated - 10/10/2023</li>
+            <li>Language - English</li>
+          </ul> <hr>
+          <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <a class="nav-link active button" id="curriculum-tab" data-bs-toggle="tab" href="#curriculum" role="tab">Curriculum</a>
+            </li>
+            <li class="nav-item" role="presentation">
+              <a class="nav-link button" id="description-tab" data-bs-toggle="tab" href="#description" role="tab">Description</a>
+            </li>
+            <li class="nav-item" role="presentation">
+              <a class="nav-link button" id="instructor-tab" data-bs-toggle="tab" href="#instructor" role="tab">Instructor</a>
+            </li>
+            <li class="nav-item" role="presentation">
+              <a class="nav-link button" id="reviews-tab" data-bs-toggle="tab" href="#reviews" role="tab">Reviews</a>
+            </li>
+          </ul>
+    
+          <div class="tab-content" id="myTabContent">
+            <div class="tab-pane fade show active" id="curriculum" role="tabpanel">
+              <h4 style="color: #008080;">Curriculum</h4>
+              <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                      Language basics <span style="position: absolute; right: 43px; font-size: 14px;">4 lessons | 50 min</span>
+                    </button>
+                  </h2>
+                  <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                      <ul style="list-style: none;">
+                        <li>
+                            <i class="fas fa-play-circle"></i>
+                            Lexical structure
+                            <span style="position: absolute; left: 910px; font-size: 14px;">10:00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-play-circle"></i>
+                            Values
+                            <span style="position: absolute; left: 910px; font-size: 14px;">12:00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-play-circle"></i>
+                            Types 
+                            <span style="position: absolute; left: 910px; font-size: 14px;">15:00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-play-circle"></i>
+                            Variables
+                            <span style="position: absolute; left: 910px; font-size: 14px;">13:00</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                      Types <span style="position: absolute; right: 43px; font-size: 14px;">3 lessons | 20 min</span>
+                    </button>
+                  </h2>
+                  <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                      <ul style="list-style: none;">
+                        <li>
+                            <i class="fas fa-play-circle"></i>
+                            Strings
+                            <span style="position: absolute; left: 910px; font-size: 14px;">06:00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-play-circle"></i>
+                            Booleans
+                            <span style="position: absolute; left: 910px; font-size: 14px;">10:00</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-play-circle"></i>
+                            Null and undefined
+                            <span style="position: absolute; left: 910px; font-size: 14px;">4:00</span>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                      Control structure <span style="position: absolute; right: 43px; font-size: 14px;">3 lessons | 30 min</span>
+                    </button>
+                  </h2>
+                  <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <ul style="list-style: none;">
+                            <li>
+                                <i class="fas fa-play-circle"></i>
+                                If/else
+                                <span style="position: absolute; left: 910px; font-size: 14px;">10:00</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-play-circle"></i>
+                                Switch
+                                <span style="position: absolute; left: 910px; font-size: 14px;">14:00</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-play-circle"></i>
+                                Loops
+                                <span style="position: absolute; left: 910px; font-size: 14px;">06:00</span>
+                            </li>
+                          </ul>
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        Function <span style="position: absolute; right: 43px; font-size: 14px;">4 lessons | 45 min</span>
+                      </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <ul style="list-style: none;">
+                            <li>
+                                <i class="fas fa-play-circle"></i>
+                                Arrow functions
+                                <span style="position: absolute; left: 910px; font-size: 14px;">15:00</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-play-circle"></i>
+                                Parameter
+                                <span style="position: absolute; left: 910px; font-size: 14px;">10:00</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-play-circle"></i>
+                                Return value
+                                <span style="position: absolute; left: 910px; font-size: 14px;">10:00</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-play-circle"></i>
+                                Recursion
+                                <span style="position: absolute; left: 910px; font-size: 14px;">10:00</span>
+                            </li>
+                          </ul>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+            </div>
+            <div class="tab-pane fade" id="description" role="tabpanel">
+              <h4 style="color: #008080;">Description</h4>
+              <p>Our JavaScript for Beginners course teaches essential programming skills and interactive web development through practical exercises and projects, perfect for newcomers and those looking to enhance their coding skills.</p>
+              <h5 style="color: #008080;">For who is this course designed?</h5>
+              <p>This course is designed for absolute beginners who want to learn JavaScript, as well as those looking to strengthen their web development skills with hands-on, practical exercises. No prior coding experience is required.</p>
+              <h5 style="color: #008080;">Why should you take this course?</h5>
+              <p>You should take this course because it offers a comprehensive introduction to JavaScript, one of the key languages for web development. It provides a solid foundation in essential concepts like variables, functions, and control flow through engaging, hands-on exercises and real-world projects. This approach not only helps you build practical coding skills but also enhances problem-solving abilities and logical thinking. With access to a supportive community and valuable resources, you'll gain confidence and be well-prepared for more advanced topics, boosting both your web development capabilities and career prospects.</p>
+            </div>
+            <div class="tab-pane fade" id="instructor" role="tabpanel">
+              <h3 style="color: #008080;">Instructor</h3>
+              <div class="instructor-info">
+                <div class="instructor-avatar">
+                    <div class="instructor-avatar">
+                        <img src="https://img.freepik.com/premium-photo/man-with-tattoo-his-arm-sits-table-with-laptop_1081342-44219.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736" alt="Instructor's Profile Picture">
+                      </div>
+                </div>
+                <div>
+                  <h4>Michael Johnson (Web Developer)</h4>
+                  <p><i class="fas fa-star"></i> 4.5 Rating</p>
+                  <p><i class="fas fa-play-circle"></i>10 Courses</p>
+                  <p><i class="fas fa-certificate"></i>3000 Reviews</p>
+                </div>
+              </div>
+              <p>Our instructor is an experienced web developer with a passion for teaching, bringing real-world expertise and practical insights to every lesson. Their hands-on approach and deep knowledge ensure you gain both the skills and confidence needed for success in web development.</p>
+            </div>
+            <div class="tab-pane fade" id="reviews" role="tabpanel">
+              <h3 style="color: #008080;">Students Feedback</h3>
+              <div class="rating-container">
+                <div class="rating-value">4.5</div>
+                <div class="star-rating">
+                  <span class="star"><i class="fas fa-star"></i></span>
+                  <span class="star"><i class="fas fa-star"></i></span>
+                  <span class="star"><i class="fas fa-star"></i></span>
+                  <span class="star"><i class="fas fa-star"></i></span>
+                  <span class="star"><i class="fas fa-star"></i></span>
+                </div>
+                <div class="rating-bars">
+                  <div class="rating-bar">
+                    <span class="rating-label">5 Star</span>
+                    <div class="bar">
+                      <div class="bar-fill" style="width: 50%;"></div>
+                    </div>
+                    <span class="percentage">50%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="rating-label">4 Star</span>
+                    <div class="bar">
+                      <div class="bar-fill" style="width: 30%;"></div>
+                    </div>
+                    <span class="percentage">30%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="rating-label">3 Star</span>
+                    <div class="bar">
+                      <div class="bar-fill" style="width: 10%;"></div>
+                    </div>
+                    <span class="percentage">10%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="rating-label">2 Star</span>
+                    <div class="bar">
+                      <div class="bar-fill" style="width: 7%;"></div>
+                    </div>
+                    <span class="percentage">7%</span>
+                  </div>
+                  <div class="rating-bar">
+                    <span class="rating-label">1 Star</span>
+                    <div class="bar">
+                      <div class="bar-fill" style="width: 3%;"></div>
+                    </div>
+                    <span class="percentage">3%</span>
+                  </div>
+                </div>
+              </div>
+              <h3 style="color: #008080;">Reviews</h3>
+              <div class="instructor-info">
+                <div class="instructor-avatar2">
+                    <img src="https://img.freepik.com/premium-photo/arafed-man-with-black-jacket-black-jacket-generative-ai_1035767-12999.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736" alt="Instructor's Profile Picture">
+                </div>
+                <div>
+                  <h4>John Doe</h4>
+                  <div>
+                    <span class="star"><i class="fas fa-star"></i></span>
+                    <span class="star"><i class="fas fa-star"></i></span>
+                    <span class="star"><i class="fas fa-star"></i></span>
+                    <span class="star"><i class="fas fa-star"></i></span>
+                    <span class="star"><i class="fas fa-star"></i></span>
+                    <span>(1 week ago)</span>
+                  </div>
+                  
+                  <p>Great introduction to JavaScript, perfect for building essential web development skills.
+                  </p>
+                </div>
+              </div>
+                
+            </div>
+          </div>
+        </div>
+        <div class="sidebar">
+          <div class="preview-image">
+            <img src="https://img.freepik.com/premium-photo/balancing-workload-stress-management-it-developers_1273023-3640.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736" alt="Course Preview">
+          </div>
+          <div class="price"><span>&#8377 3099</span></div>
+          <a href="#" class="enroll-button">Enroll Now</a>
+          <h3>Course Features</h3>
+          <ul class="feature-list">
+            <li>Total 14 lessons</li>
+            <li>Hands-on Practice</li>
+            <li>Real-World Projects</li>
+            <li>Beginner-Friendly</li>
+          </ul>
+        </div>
+      </div>
+
+
+      <footer>
+        <div class="container3">
+            <div class="sec aboutus">
+                <h2>About Us</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae qui omnis nesciunt, suscipit nisi tenetur porro. Voluptates, eaque minima quod harum quia corrupti consequuntur aperiam dignissimos repudiandae sapiente quas iste.</p>
+                <ul class="sci">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </div>
+            <div class="sec quicklinks">
+                <h2>Support</h2>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="sec quicklinks">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="SkillSpark.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="instructor.html">Teach</a></li>
+                </ul>
+            </div>
+            <div class="sec newsletter">
+                <h2>Newsletter</h2>
+                <p>You can trust us, we only send promo offers.</p>
+                <div class="subscribe">
+                    <input type="text" placeholder="Your Email address"><a href="#" class="teal">SUBSCRIBE</a>
+                </div>
+            </div> 
+        </div>
+        <div class="copyrightText">
+            <p>Copyright 2024. All Rights Reserved</p>
+        </div>
+    </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

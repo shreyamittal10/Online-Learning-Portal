@@ -1,0 +1,438 @@
+
+/* Navbar start */
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1vw 8vw;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+nav img {
+  width: 200px;
+  cursor: pointer;
+}
+
+nav .navigation {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-grow: 1;
+}
+
+nav .navigation ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav .navigation ul li {
+  margin-left: 30px;
+}
+
+nav .navigation ul li a.active {
+  text-decoration: none;
+  color: #008080;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+nav .navigation ul li a.nav-item {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+nav .navigation ul li a.btn {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 16px;
+  background-color: #008080;
+  border-radius: 47%;
+  padding: 10px;
+}
+
+nav .navigation ul li a.btn:hover {
+  color: white;
+}
+
+nav .navigation ul li a:hover {
+  color: #008080;
+}
+
+/* Menu toggle button */
+.menu-toggle {
+  display: none;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+  position: absolute;
+  right: 1vw; /* Adjust as needed */
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+  nav {
+      flex-direction: column;
+      padding: 1vw 4vw;
+  }
+
+  nav .navigation {
+      display: none;
+      width: 100%;
+      margin-top: 10px;
+      flex-direction: column;
+  }
+
+  nav .navigation ul {
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+  }
+
+  nav .navigation ul li {
+      margin: 10px 0;
+  }
+
+  .menu-toggle:checked + .menu-icon + .navigation {
+      display: flex;
+  }
+
+  .menu-icon {
+      display: block;
+  }
+}
+/*Navbar end*/
+
+/*Reasons, Begin Heading start*/
+.section-title {
+  text-transform: uppercase;
+}
+
+/*Reasons, Begin Heading end*/
+
+/*Parallax start*/
+.parallax {
+  height: 100vh;
+  background-image: url('view-futuristic-high-tech-classroom-students.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative; /* Add this line to position the overlay */
+}
+
+.parallax::before {
+  content: "";
+  position: absolute;   /*The ::before pseudo-element allows you to insert content before the main content of the element.*/
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Set the overlay color and opacity */
+  /* z-index: 1; /* Ensure the overlay is below the content */
+}
+
+.parallax-content {
+  position: relative;
+  top: 40%;
+  /* transform: translateY(-50%);*/
+  text-align: center;
+  color: white;
+  /*z-index: 2; /* Ensure the content is above the overlay */
+}
+
+.parallax-content button{
+  background-color: #008080;
+  color: white;
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+.parallax-content button:hover{
+  background-color: rgb(216, 214, 214);
+  color: #008080;
+}
+
+.parallax-content h1{
+  color: #008080;
+}
+
+.parallax-content h2{
+  color: rgb(226, 226, 164);
+  font-size: 40px;
+}
+/*Parallax end*/
+
+.course-cards {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+
+}
+/*Reasons start*/
+.reasons{
+  margin-top: 60px;
+}
+
+.card3 h4{
+  color: #008080;
+}
+
+.card3 {
+  text-align: center;
+  padding: 20px;
+  border: 2px solid #008080;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #F0FBFC;
+}
+
+.card3 img {
+  max-width: 150px;
+  margin-bottom: 10px;
+}
+/*Reasons end*/
+
+/*How to teach start*/
+.nav .button{
+  color: #008080;
+}
+
+.container8 {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
+
+.content {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.text {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.image {
+  flex: 1;
+}
+
+.how {
+  max-width: 400px;
+  height: 200px;
+  margin-left: 100px;
+  border: 4px solid #008080;
+}
+
+h4 {
+  margin-top: 20px;
+  color: #008080;
+}
+/*How to teach end*/
+
+#cart-count {
+  position: relative;
+  display: inline-block;
+  margin-left: 2px;
+  color: #008080; /* You can style this as you like */
+}
+
+#cart-icon{
+  color: black;
+  margin-left: 20px;
+}
+
+#cart-icon:hover{
+  color: #008080;
+  
+}
+
+/* Footer Start */
+footer {
+  position: relative;
+  width: 100%;
+  padding: 50px 100px;
+  background: #008080;
+  box-sizing: border-box;
+}
+
+footer .container3 .sec h2:hover{
+  color: #000;
+}
+
+footer .container3 .sec p:hover{
+  color: #000;
+}
+
+footer .container3 .sci li a i:hover{
+  color: #000;
+}
+
+footer .container3 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-gap: 20px;
+  box-sizing: border-box;
+}
+
+footer .container3 .sec h2 {
+  color: #fff;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+footer .container3 .sec p {
+  color: #fff;
+}
+
+footer .container3 .sci {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, 50px);
+  gap: 10px;
+}
+
+footer .container3 .sci li{
+  list-style: none;
+}
+
+footer .container3 .quicklinks ul li{
+  list-style: none;
+}
+
+footer .container3 .sci li a {
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  background: #fff;
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+footer .container3 .sci li a i {
+  color: #7e7d7d;
+  font-size: 25px;
+}
+
+footer .container3 .quicklinks ul li a {
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+footer .container3 .quicklinks ul li a:hover {
+  color: #000;
+}
+
+footer input {
+  width: calc(100% - 80px); /* Adjust width for responsiveness */
+  padding: 15px 12px;
+  background: #fff;
+  border: 0;
+  border-right: 1px solid black;
+  outline: none;
+}
+
+footer .subscribe {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+}
+
+footer .subscribe a {
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 16px 12px;
+  background-color: #fff;
+  font-weight: 600;
+}
+
+footer .subscribe a.teal {
+  color: #797878;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+footer .subscribe a.teal:hover {
+  color: #000;
+}
+
+footer .copyrightText {
+  width: 100%;
+  padding: 20px 100px 30px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  footer {
+      padding: 50px 50px;
+  }
+  footer .container3 {
+      grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  footer {
+      padding: 30px 20px;
+  }
+  footer .container3 {
+      grid-template-columns: 1fr 1fr;
+  }
+  footer .container3 .sci {
+      grid-template-columns: repeat(4, 30px);
+  }
+  footer input {
+      width: calc(100% - 60px);
+  }
+  footer .copyrightText {
+      padding: 20px 20px 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  footer .container3 {
+      grid-template-columns: 1fr;
+  }
+  footer .container3 .sci {
+      grid-template-columns: repeat(4, 25px);
+  }
+  footer input {
+      width: calc(100% - 40px);
+  }
+  footer .subscribe {
+      flex-direction: column;
+      align-items: stretch;
+  }
+  footer .subscribe input {
+      margin-bottom: 10px;
+  }
+  footer .copyrightText {
+      padding: 20px 10px 30px;
+  }
+}
+/*Footer end*/

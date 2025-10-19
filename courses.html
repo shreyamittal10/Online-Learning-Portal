@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <link rel="stylesheet" href="SkillSpark.css">
+        <link rel="icon" type="image" href="C:\Users\shrey\Downloads\output-onlinetools.png">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+	    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+	    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet">
+	    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+        <style>
+            /* Chat Bot */
+            #chat-container {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 300px;
+            display: none; /* Hidden by default */
+            border: 1px solid #ccc;
+            background: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        #chatbox {
+            padding: 10px;
+            height: 250px;
+            overflow-y: auto;
+            background-color: #f9f9f9;
+        }
+        #user-input {
+            width: calc(100% - 20px);
+            box-sizing: border-box;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-top: none;
+            border-radius: 0 0 5px 5px;
+        }
+        #toggle-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #008080;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 15px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        #toggle-button:hover {
+            background: #008080;
+        }
+        #close-button {
+            background: none;
+            border: none;
+            color: #aaa;
+            font-size: 18px;
+            cursor: pointer;
+            position: absolute;
+            top: 0;
+            right: 10px;
+        }
+        #close-button:hover {
+            color: #008080;
+        }
+        .message {
+            margin: 5px 0;
+            padding: 8px;
+            border-radius: 5px;
+            max-width: 80%;
+            clear: both;
+        }
+        .user-message {
+            background-color: #008080;
+            color: white;
+            float: right;
+            text-align: right;
+        }
+        .bot-message {
+            background-color: #e9e9e9;
+            color: black;
+            float: left;
+            text-align: left;
+        }
+        #messages {
+            overflow-y: auto;
+            height: calc(100% - 30px);
+        }
+
+        /* Comparison */
+        td>img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+        }
+        .table th {
+            color: #008080; 
+        }
+        .form-control {
+            color: #008080; /* Text color for the dropdown */
+        }
+        .form-control option {
+            color: #008080; /* Text color for options */
+        }
+    </style>
+        </style>
+</head>
+<body>
+
+    <nav>
+        <img src="Logo3.png" alt="SkillSpark">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <div class="navigation">
+            <ul>
+                <li><a class="nav-item" href="SkillSpark.html">HOME</a></li>
+                <li><a class="nav-item" href="about.html">ABOUT</a></li>
+                <li><a class="active" href="courses.html">COURSES</a></li>
+                <li><a class="nav-item" href="contact.html">CONTACT</a></li>
+                <li><a class="nav-item" href="instructor.html">INSTRUCTOR</a></li>
+				<a class="nav-item" id="cart-icon" href="#" onclick="toggleCartPopup();"><i class="bi bi-cart"></i><span id="cart-count">0</span></a>
+            </ul>
+        </div>
+    </nav>        
+    
+
+
+    <div class="container4">
+        <div class="image-container">
+            <img src="https://img.freepik.com/premium-photo/it-engineer-working-with-his-pc_1261838-12101.jpg?uid=R145985832&ga=GA1.2.1286502568.1723722736" alt="Image 1">
+            <img src="https://img.freepik.com/free-photo/office-workers-using-finance-graphs_23-2150408661.jpg?uid=R145985832&ga=GA1.2.1286502568.1723722736" alt="Image 2">
+            <img src="https://img.freepik.com/premium-photo/graphic-designer-hd-image_1012565-17131.jpg?uid=R145985832&ga=GA1.2.1286502568.1723722736" alt="Image 3">
+        </div>
+        <h1 class="overlay">Courses</h1>
+    </div>
+
+
+    <div class="container-xxl py-5 category">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="section-title bg-white text-center px-3" style="color: #008080;">Categories</h6>
+                <h1 class="mb-5">Course Categories</h1>
+            </div>
+            <div class="row g-3">
+                <div class="col-lg-7 col-md-6">
+                    <div class="row g-3">
+                        <div class="col-lg-12 col-md-12 wow zoomIn" data-wow-delay="0.1s">
+                            <a class="position-relative d-block overflow-hidden" href="">
+                                <img class="img-fluid" src="C:\Users\shrey\Downloads\cat-1.jpg" alt="">
+                                <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="margin: 1px;">
+                                    <h5 class="m-0" style="color: #504f4f;">Web Design</h5>
+                                    <small style="color: #008080;">78 Courses</small>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-6 col-md-12 wow zoomIn" data-wow-delay="0.3s">
+                            <a class="position-relative d-block overflow-hidden" href="">
+                                <img class="img-fluid" src="C:\Users\shrey\Downloads\cat-2.jpg" alt="">
+                                <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="margin: 1px;">
+                                    <h5 class="m-0" style="color: #504f4f;">Graphic Design</h5>
+                                    <small style="color: #008080;">49 Courses</small>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-lg-6 col-md-12 wow zoomIn" data-wow-delay="0.5s">
+                            <a class="position-relative d-block overflow-hidden" href="">
+                                <img class="img-fluid" src="C:\Users\shrey\Downloads\cat-3.jpg" alt="">
+                                <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="margin: 1px;">
+                                    <h5 class="m-0" style="color: #504f4f;">Video Editing</h5>
+                                    <small style="color: #008080;">36 Courses</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-6 wow zoomIn" data-wow-delay="0.7s" style="min-height: 350px;">
+                    <a class="position-relative d-block h-100 overflow-hidden" href="">
+                        <img class="img-fluid position-absolute w-100 h-100" src="C:\Users\shrey\Downloads\cat-4.jpg" alt="" style="object-fit: cover;">
+                        <div class="bg-white text-center position-absolute bottom-0 end-0 py-2 px-3" style="margin:  1px;">
+                            <h5 class="m-0" style="color: #504f4f;">Online Marketing</h5>
+                            <small style="color: #008080;">22 Courses</small>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-xxl py-5">
+        <div class="">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="section-title bg-white text-center px-3" style="color: #008080;">Courses</h6>
+                <h1 class="mb-5">Popular Courses</h1>
+            </div>
+
+            <!-- Sorting Dropdown -->
+        <div class="d-flex justify-content-center mb-4">
+            <h4 style="margin-right: 10px;">Sort</h4>
+            <select id="sortOptions" class="form-select w-25" onchange="sortCourses()">
+                <option value="priceLowToHigh">Price: Low to High</option>
+                <option value="priceHighToLow">Price: High to Low</option>
+                <option value="rating">Rating</option>
+                <option value="duration">Duration</option>
+            </select>
+        </div>
+
+            <div class="row g-4 justify-content-center" id="course-list">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="https://img.freepik.com/free-photo/portrait-focused-programer-writing-code-looking-multiple-computer-screens-displaying-programming-language-algorithm-software-developer-coding-while-colleagues-doing-teamwork-background_482257-43996.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736" alt="" style="height: 260px;">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="course_details.html" class="flex-shrink-0 btn btn-sm px-3 border-end" style="border-radius: 30px 0 0 30px; background-color: #008080; color: white;">Read More</a>
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3" onclick="addToCart('JavaScript for Beginners', 3099);" style="border-radius: 0 30px 30px 0; background-color: #008080; color: white;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-0">&#8377 3099</h3>
+                            <div class="mb-3">
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small>(239)</small>
+                            </div>
+                            <h5 class="mb-4">JavaScript for Beginners</h5>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie me-2" style="color: #008080;"></i>Michael Johnson</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock me-2" style="color: #008080;"></i>2.25 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user me-2" style="color: #008080;"></i>30 Students</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="https://img.freepik.com/premium-photo/advocating-improved-public-health-policies-ar-generative-ai_1198295-123738.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736" alt="">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3 border-end" style="border-radius: 30px 0 0 30px; background-color: #008080; color: white;">Read More</a>
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3" onclick="addToCart('Introduction to Public Health', 2600);" style="border-radius: 0 30px 30px 0; background-color: #008080; color: white;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-0">&#8377 2600</h3>
+                            <div class="mb-3">
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small>(209)</small>
+                            </div>
+                            <h5 class="mb-4">Introduction to Public Health</h5>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie me-2" style="color: #008080;"></i>Dr. Jason Clark</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock me-2" style="color: #008080;"></i>1.33 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user me-2" style="color: #008080;"></i>40 Students</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="https://img.freepik.com/premium-photo/young-man-woman-using-laptop-sitting-table-studying-together_161094-6867.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736" alt="">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3 border-end" style="border-radius: 30px 0 0 30px; background-color: #008080; color: white;">Read More</a>
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3" onclick="addToCart('Modern Literature and Criticism', 1500);" style="border-radius: 0 30px 30px 0; background-color: #008080; color: white;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-0">&#8377 1500</h3>
+                            <div class="mb-3">
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small>(200)</small>
+                            </div>
+                            <h5 class="mb-4">Modern Literature and Criticism</h5>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie me-2" style="color: #008080;"></i>Claire Roberts</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock me-2" style="color: #008080;"></i>1.89 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user me-2" style="color: #008080;"></i>45 Students</small>
+                        </div>
+                    </div>
+                </div> 
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="https://img.freepik.com/premium-photo/adult-woman-scientist-medical-coat-conducts-experiments-with-liquid_1199132-183825.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736" alt="">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3 border-end" style="border-radius: 30px 0 0 30px; background-color: #008080; color: white;">Read More</a>
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3" onclick="addToCart('Fundamentals of Biochemistry', 2000);" style="border-radius: 0 30px 30px 0; background-color: #008080; color: white;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-0">&#8377 2000</h3>
+                            <div class="mb-3">
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small>(186)</small>
+                            </div>
+                            <h5 class="mb-4">Fundamentals of Biochemistry</h5>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie me-2" style="color: #008080;"></i>Sarah Lewis</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock me-2" style="color: #008080;"></i>2.09 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user me-2" style="color: #008080;"></i>25 Students</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="https://img.freepik.com/free-photo/team-working-together-project_23-2149325446.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736&semt=ais_hybrid" alt="" style="height: 260px;">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3 border-end" style="border-radius: 30px 0 0 30px; background-color: #008080; color: white;">Read More</a>
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3" onclick="addToCart('Introduction to Sociology', 1700);" style="border-radius: 0 30px 30px 0; background-color: #008080; color: white;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-0">&#8377 1700</h3>
+                            <div class="mb-3">
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small>(162)</small>
+                            </div>
+                            <h5 class="mb-4">Introduction to Sociology</h5>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie me-2" style="color: #008080;"></i>Steven Cohen</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock me-2" style="color: #008080;"></i>3.00 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user me-2" style="color: #008080;"></i>42 Students</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="course-item bg-light">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="https://img.freepik.com/free-photo/department-meeting_23-2147626530.jpg?t=st=1723835504~exp=1723839104~hmac=ece2013ae086007b65dec205bfffface74e6e7c5f99e6aa38ae5abcc8bc45cdb&w=1060" alt="">
+                            <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3 border-end" style="border-radius: 30px 0 0 30px; background-color: #008080; color: white;">Read More</a>
+                                <a href="#" class="flex-shrink-0 btn btn-sm px-3" onclick="addToCart('Business and Management', 2000);" style="border-radius: 0 30px 30px 0; background-color: #008080; color: white;">Join Now</a>
+                            </div>
+                        </div>
+                        <div class="text-center p-4 pb-0">
+                            <h3 class="mb-0">&#8377 2000</h3>
+                            <div class="mb-3">
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small class="fa fa-star" style="color: #008080;"></small>
+                                <small>(150)</small>
+                            </div>
+                            <h5 class="mb-4">Business and Management</h5>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie me-2" style="color: #008080;"></i>Nancy Adler</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock me-2" style="color: #008080;"></i>1.49 Hrs</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-user me-2" style="color: #008080;"></i>33 Students</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-white text-center px-3" style="color: #008080;">Comparison</h6>
+            <h1 class="mb-5">Compare Courses</h1>
+        </div>
+        <div class="col-md-9 mx-auto">
+            <table class="table">
+                <tr class="bg-light">
+                    <th>Select Course</th>
+                    <th width="300px">
+                        <select class="form-control" id="select1" onchange="item1(this.value)">
+                            <option value="0">-- Select Anyone --</option>
+                        </select>
+                    </th>
+                    <th width="300px">
+                        <select class="form-control" id="select2" onchange="item2(this.value)">
+                            <option value="0">-- Select Anyone --</option>
+                        </select>
+                    </th>
+                </tr>
+                <tr>
+                    <th>Image</th>
+                    <td>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/1665px-No-Image-Placeholder.svg.png"
+                            id="img1" alt=" ">
+                    </td>
+                    <td>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/No-Image-Placeholder.svg/1665px-No-Image-Placeholder.svg.png"
+                            id="img2" alt=" ">
+                    </td>
+                </tr>
+                <tr>
+                    <th>Price</th>
+                    <td id="price1">N/A</td>
+                    <td id="price2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Description</th>
+                    <td id="desc1">N/A</td>
+                    <td id="desc2">N/A</td>
+                </tr>
+                <tr>
+                    <th>Instructor</th>
+                    <td id="instructor1">N/A</td>
+                    <td id="instructor2">N/A</td>
+                </tr>
+            </table>
+
+        </div>
+    </div>
+
+
+    <!--Chat Bot-->
+    <button id="toggle-button" title="Chat">
+        <i class="fas fa-comments"></i>
+    </button>
+    <div id="chat-container">
+        <button id="close-button">&times;</button>
+        <div id="chatbox">
+            <div id="messages"></div>
+        </div>
+        <input type="text" id="user-input" placeholder="Ask me about courses...">
+    </div>
+
+    <!--Cart-->
+    <div id="cart-popup">
+        <h3>Your Cart</h3>
+        <ul></ul>
+        <p>Total: &#8377 0</p>
+        <button onclick="checkout()">Checkout</button>
+        <button onclick="closeCart()">Close</button>
+    </div>
+    
+
+    <footer>
+        <div class="container3">
+            <div class="sec aboutus">
+                <h2>About Us</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae qui omnis nesciunt, suscipit nisi tenetur porro. Voluptates, eaque minima quod harum quia corrupti consequuntur aperiam dignissimos repudiandae sapiente quas iste.</p>
+                <ul class="sci">
+                    <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </div>
+            <div class="sec quicklinks">
+                <h2>Support</h2>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Help</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="sec quicklinks">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="SkillSpark.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="instructor.html">Teach</a></li>
+                </ul>
+            </div>
+            <div class="sec newsletter">
+                <h2>Newsletter</h2>
+                <p>You can trust us, we only send promo offers.</p>
+                <div class="subscribe">
+                    <input type="text" placeholder="Your Email address"><a href="#" class="teal">SUBSCRIBE</a>
+                </div>
+            </div> 
+        </div>
+        <div class="copyrightText">
+            <p>Copyright 2024. All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="SkillSpark.js"></script>
+    <script>
+        // let cart = [];
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+function addToCart(courseName, price) {
+    cart.push({ name: courseName, price: price });
+    localStorage.setItem('cart', JSON.stringify(cart)); // Save to localStorage
+    updateCartDisplay();
+}
+
+function updateCartDisplay() {
+    const cartCount = document.getElementById('cart-count');
+    cartCount.textContent = cart.length;
+    // When you set textContent, it replaces any existing content within that element with the new content.
+
+    const cartPopup = document.getElementById('cart-popup');
+    const cartTotal = cart.reduce((total, item) => total + item.price, 0);
+    
+    cartPopup.innerHTML = `
+        <h3>Your Cart</h3>
+        <ul>
+            ${cart.map(item => `<li>${item.name} - &#8377 ${item.price}</li>`).join('')}
+        </ul>
+        <p>Total: &#8377 ${cartTotal}</p>
+        <button onclick="checkout()">Checkout</button>
+        <button onclick="closeCart()">Close</button>
+    `;
+}
+
+function toggleCartPopup() {
+    const cartPopup = document.getElementById('cart-popup');
+    cartPopup.style.display = cartPopup.style.display === 'block' ? 'none' : 'block';
+}
+
+function checkout() {
+    alert('Proceeding to checkout...');
+    window.location.href = 'checkout.html';
+}
+
+function closeCart() {
+    document.getElementById('cart-popup').style.display = 'none';
+}
+// Call this when the page is loaded to populate the cart from localStorage
+updateCartDisplay();
+
+
+
+
+
+// Array to hold courses (mock data for course details)
+const courseList = [
+    {
+        title: 'JavaScript for Beginners',
+        price: 3099,
+        rating: 5,
+        duration: 2.25,
+        students: 30,
+        reviews: 239,
+        img: 'https://img.freepik.com/free-photo/portrait-focused-programer-writing-code-looking-multiple-computer-screens-displaying-programming-language-algorithm-software-developer-coding-while-colleagues-doing-teamwork-background_482257-43996.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736',
+        instructor: 'Michael Johnson'
+    },
+    {
+        title: 'Introduction to Public Health',
+        price: 2600,
+        rating: 5,
+        duration: 1.33,
+        students: 40,
+        reviews: 200,
+        img: 'https://img.freepik.com/premium-photo/advocating-improved-public-health-policies-ar-generative-ai_1198295-123738.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736',
+        instructor: 'Dr. Jason Clark'
+    },
+    {
+        title: 'Modern Literature and Criticism',
+        price: 1500,
+        rating: 4,
+        duration: 1.89,
+        students: 45,
+        reviews: 209,
+        img: 'https://img.freepik.com/premium-photo/young-man-woman-using-laptop-sitting-table-studying-together_161094-6867.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736',
+        instructor: 'Claire Roberts'
+    },
+    {
+        title: 'Fundamentals of Biochemistry',
+        price: 2000,
+        rating: 3,
+        duration: 2.09,
+        students: 25,
+        reviews: 186,
+        img: 'https://img.freepik.com/premium-photo/adult-woman-scientist-medical-coat-conducts-experiments-with-liquid_1199132-183825.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736',
+        instructor: 'Sarah Lewis'
+    },
+    {
+        title: 'Introduction to Sociology',
+        price: 1700,
+        rating: 5,
+        duration: 3.00,
+        students: 42,
+        reviews: 150,
+        img: 'https://img.freepik.com/free-photo/team-working-together-project_23-2149325446.jpg?uid=R145985832&ga=GA1.1.1286502568.1723722736&semt=ais_hybrid',
+        instructor: 'Steven Cohen'
+    },
+    {
+        title: 'Business and Management',
+        price: 2000,
+        rating: 4,
+        duration: 1.49,
+        students: 33,
+        reviews: 162,
+        img: 'https://img.freepik.com/free-photo/department-meeting_23-2147626530.jpg?t=st=1723835504~exp=1723839104~hmac=ece2013ae086007b65dec205bfffface74e6e7c5f99e6aa38ae5abcc8bc45cdb&w=1060',
+        instructor: 'Nancy Adler'
+    }
+];
+
+// Function to render course items dynamically
+function renderCourses(sortedCourses) {
+    const courseListElement = document.getElementById('course-list');
+    courseListElement.innerHTML = ''; // Clear previous list
+
+    sortedCourses.forEach(course => {
+        const courseItem = `
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="course-item bg-light">
+                    <div class="position-relative overflow-hidden">
+                        <img class="img-fluid" src="${course.img}" alt="" style="height: 260px;">
+                        <div class="w-100 d-flex justify-content-center position-absolute bottom-0 start-0 mb-4">
+                            <a href="#" class="flex-shrink-0 btn btn-sm px-3 border-end" style="border-radius: 30px 0 0 30px; background-color: #008080; color: white;">Read More</a>
+                            <a href="#" class="flex-shrink-0 btn btn-sm px-3" onclick="addToCart('${course.title}', ${course.price});" style="border-radius: 0 30px 30px 0; background-color: #008080; color: white;">Join Now</a>
+                        </div>
+                    </div>
+                    <div class="text-center p-4 pb-0">
+                        <h3 class="mb-0">&#8377 ${course.price}</h3>
+                        <div class="mb-3">
+                            ${'<small class="fa fa-star" style="color: #008080;"></small>'.repeat(course.rating)}
+                            <small>(${course.reviews})</small>
+                        </div>
+                        <h5 class="mb-4">${course.title}</h5>
+                    </div>
+                    <div class="d-flex border-top">
+                        <small class="flex-fill text-center border-end py-2"><i class="fa fa-user-tie me-2" style="color: #008080;"></i>${course.instructor}</small>
+                        <small class="flex-fill text-center border-end py-2"><i class="fa fa-clock me-2" style="color: #008080;"></i>${course.duration} Hrs</small>
+                        <small class="flex-fill text-center py-2"><i class="fa fa-user me-2" style="color: #008080;"></i>${course.students} Students</small>
+                    </div>
+                </div>
+            </div>
+        `;
+        courseListElement.innerHTML += courseItem;
+    });
+}
+
+// Sorting function for courseList array
+function sortCourses() {
+    const sortBy = document.getElementById('sortOptions').value;
+    let sortedCourses = [...courseList];
+    // A copy of the courseList array is created using the spread operator ([...courseList]) to 
+    // avoid modifying the original array directly.
+
+    if (sortBy === 'priceLowToHigh') {
+        sortedCourses.sort((a, b) => a.price - b.price);
+    } else if (sortBy === 'priceHighToLow') {
+        sortedCourses.sort((a, b) => b.price - a.price);
+    } else if (sortBy === 'rating') {
+        sortedCourses.sort((a, b) => b.rating - a.rating);
+    } else if (sortBy === 'duration') {
+        sortedCourses.sort((a, b) => a.duration - b.duration);
+    }
+
+    renderCourses(sortedCourses);
+}
+
+// Initial render of courses
+renderCourses(courseList);
+</script>
+</body>
+</html>
